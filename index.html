@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wordly Dictionary</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app-container">
+
+    <h1>Wordly Dictionary</h1>
+
+    <!-- Form calls JavaScript function directly -->
+    <form onsubmit="searchWord(event)">
+      <input
+        type="text"
+        name="word"
+        placeholder="Enter a word"
+        required
+      >
+
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- Results -->
+    <div id="results"></div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
